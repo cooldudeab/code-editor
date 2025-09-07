@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Live Code Editor</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/codemirror.min.css">
+</head>
+<body>
+    <nav>
+        <h1>Live Code Editor</h1>
+        <button id="themeToggle">Toggle Theme</button>
+    </nav>
+    <div class="container">
+        <div class="editors">
+            <div class="editor-panel">
+                <h2>HTML</h2>
+                <textarea id="htmlEditor" placeholder="Write HTML here..."></textarea>
+            </div>
+            <div class="editor-panel">
+                <h2>CSS</h2>
+                <textarea id="cssEditor" placeholder="Write CSS here..."></textarea>
+            </div>
+            <div class="editor-panel">
+                <h2>JavaScript</h2>
+                <textarea id="jsEditor" placeholder="Write JavaScript here..."></textarea>
+            </div>
+        </div>
+        <div class="preview">
+            <h2>Output</h2>
+            <iframe id="output"></iframe>
+            <h3>Console</h3>
+            <div id="consoleOutput"></div>
+        </div>
+    </div>
+    <div class="buttons">
+        <button onclick="runCode()">Run Code</button>
+        <button onclick="downloadCode()">Download Code</button>
+        <button onclick="clearCode()">Clear</button>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/codemirror.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/mode/javascript/javascript.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/mode/css/css.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/codemirror/5.65.13/mode/htmlmixed/htmlmixed.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
